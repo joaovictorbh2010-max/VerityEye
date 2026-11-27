@@ -1,0 +1,3 @@
+# Optional — verityeye works with the Python standard library alone.
+# requests is only used by the "hashcheck" module (VirusTotal lookup).
+requests>=2.31.0
